@@ -1,0 +1,244 @@
+<!-- Day 1 – Introduction to Web Development -->
+
+Today I learned what frontend development is and how HTML, CSS, and JavaScript work together. Installed VS Code and created my first folder.
+
+Code Practiced:
+
+<h1>Hello Web Development!</h1>
+
+<!-- Day 2 – Basic HTML Structure -->
+
+Studied basic HTML tags like <html>, <head>, <body>, headings, and paragraphs.
+
+Code:
+
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>My First Web Page</h1>
+    <p>This is a paragraph.</p>
+  </body>
+</html>
+
+<!-- Day 3 – Links & Images -->
+
+Learned about anchors, image tags, and absolute vs relative paths.
+
+<a href="https://google.com">Visit Google</a>
+<img src="image.png" alt="Sample Image">
+
+<!-- Day 4 – Lists & Tables -->
+
+Practiced ordered lists, unordered lists, and tables.
+
+<ul>
+  <li>HTML</li>
+  <li>CSS</li>
+</ul>
+
+<!-- Day 5 – Forms & Input Types -->
+
+Worked with HTML forms, labels, and different types of inputs.
+
+<form>
+  <input type="text" placeholder="Enter name">
+  <input type="email" placeholder="Email">
+</form>
+
+<!-- Day 6 – Semantic HTML -->
+
+Learned semantic tags like <header>, <footer>, <article>, <section>.
+
+<header><h1>My Blog</h1></header>
+<!-- 
+Day 7 – Intro to CSS -->
+
+Added CSS via inline, internal, and external stylesheet.
+
+p { color: blue; }
+
+<!-- Day 8 – CSS Selectors -->
+
+Covered class, id, universal, and attribute selectors.
+
+#title { font-size: 30px; }
+.box { border: 1px solid black; }
+
+<!-- Day 9 – Box Model -->
+
+Studied padding, margin, border, and width/height.
+
+.div1 {
+  padding: 20px;
+  margin: 10px;
+  border: 2px solid red;
+}
+
+<!-- Day 10 – Flexbox Basics -->
+
+Learned display: flex, justify-content, align-items.
+
+.container {
+  display: flex;
+  justify-content: space-between;
+}
+
+<!-- Day 11 – Grid Layout -->
+
+Created layouts using CSS Grid.
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+<!-- Day 12 – Colors & Fonts -->
+
+Used color codes, Google Fonts, and font properties.
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #444;
+}
+
+<!-- Day 13 – Forms CSS Styling -->
+
+Styled forms and buttons.
+
+button {
+  padding: 10px;
+  background: purple;
+  color: white;
+}
+
+<!-- Day 14 – Responsive Design -->
+
+Learned media queries and mobile-first design.
+
+@media (max-width: 600px) {
+  .box { width: 100%; }
+}
+
+<!-- Day 15 – CSS Animations -->
+
+Created smooth animations using @keyframes.
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+<!-- Day 16 – JavaScript Introduction -->
+
+Learned variables, data types, and console logging.
+
+let name = "Tanveer";
+console.log(name);
+<!-- 
+Day 17 – Functions & Events -->
+
+Created functions and added click events.
+
+function greet() {
+  alert("Hello!");
+}
+document.getElementById("btn").onclick = greet;
+
+<!-- Day 18 – DOM Manipulation -->
+
+Manipulated elements using JS.
+
+document.querySelector("h1").innerText = "Updated Title!";
+
+<!-- Day 19 – Arrays & Loops -->
+
+Worked on for-loops, forEach, and array methods.
+
+let fruits = ["Apple", "Banana"];
+fruits.forEach(f => console.log(f));
+
+<!-- Day 20 – Objects -->
+
+Created custom objects and accessed properties.
+
+let user = { name: "Tanveer", age: 20 };
+console.log(user.name);
+<!-- 
+Day 21 – Form Validation -->
+
+Added simple input validation.
+
+if (email.value === "") {
+  alert("Email is required");
+}
+
+<!-- Day 22 – LocalStorage -->
+
+Stored and retrieved small data.
+
+localStorage.setItem("name", "Tanveer");
+console.log(localStorage.getItem("name"));
+<!-- 
+Day 23 – Timers & Intervals -->
+
+Used setTimeout and setInterval.
+
+setTimeout(() => alert("Welcome!"), 2000);
+
+<!-- Day 24 – Creating a Simple Calculator -->
+
+Built a small calculator UI + logic.
+
+function add(a, b) {
+  return a + b;
+}
+<!-- 
+Day 25 – Making a Mini Project (To-Do App) -->
+
+Added tasks dynamically to a list.
+
+function addTask() {
+  let li = document.createElement("li");
+  li.innerText = input.value;
+  list.appendChild(li);
+}
+
+<!-- Day 26 – Understanding Fetch API -->
+
+Fetched data from a public API.
+
+fetch("https://api.quotable.io/random")
+  .then(res => res.json())
+  .then(data => console.log(data));
+<!-- 
+Day 27 – Error Handling -->
+
+Used try-catch in JS.
+
+try {
+  undefinedFunction();
+} catch (error) {
+  console.log("Error:", error);
+}
+
+<!-- Day 28 – ES6 Features -->
+
+Learned arrow functions, let/const, template strings.
+
+const greet = (name) => `Hello ${name}`;
+
+<!-- Day 29 – Final Mini Project Integration -->
+
+Combined HTML + CSS + JS into a working webpage.
+
+document.getElementById("mode").addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+});
+
+<!-- Day 30 – Project Deployment & GitHub -->
+
+Completed project, created README, and pushed code to GitHub.
+
+git add .
+git commit -m "Final project upload"
+git push
